@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix 3D Wedding Website Business Software",
+  "description": "Start your own 3D interactive wedding website and invitation business without design skills and earn ₹30,000 to ₹1,00,000 per month.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
